@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', monospace;
+  background-color: #1a1a1a;
+  padding: 40px;
+}
+
+h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+
+
+.numbers-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  list-style: none;
+
+  li {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.15);
+      cursor: default;
+    }
+  }
+
+  .generate-colors(@n) when (@n <= 100) {
+    @r: @n;
+    @g: 256 - @n;
+
+    li:nth-child(@{n}) {
+      background-color: rgb(@r, @g, 0);
+    }
+
+    .generate-colors(@n + 1);
+  }
+
+  .generate-colors(1);
+}

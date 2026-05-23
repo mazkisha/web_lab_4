@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.logo {
+  text-align: center;
+  width: 100%;
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.navbar {
+  background-color: #e8e8e8;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navbar nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.navbar nav a {
+  color: #5a5acd;
+  text-decoration: underline;
+  font-size: 15px;
+}
+.navbar nav a:hover {
+  color: rgb(44.8837209302, 44.8837209302, 148.1162790698);
+  text-decoration: none;
+}
+
+.hero {
+  background-color: #e8e8e8;
+  border: 1px solid #ccc;
+  padding: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero p {
+  font-size: 16px;
+  color: #333;
+}
+
+.columns {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.columns .column {
+  background-color: #e8e8e8;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+  flex: 1;
+  min-height: 100px;
+  margin-bottom: 0;
+}
+.columns .column p {
+  font-size: 14px;
+  color: #333;
+}
+
+.footer {
+  background-color: #e8e8e8;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+.footer p {
+  font-size: 14px;
+  color: #333;
+}

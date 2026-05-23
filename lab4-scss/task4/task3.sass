@@ -1,0 +1,97 @@
+
+$color-bg: #f0f0f0
+$color-block: #e8e8e8
+$color-border: #ccc
+$color-text: #333
+$color-link: #5a5acd
+$color-logo: #222
+$font-main: Georgia, serif
+$max-width: 860px
+
+
+=section-block($padding: 20px)
+  background-color: $color-block
+  border: 1px solid $color-border
+  padding: $padding
+  margin-bottom: 20px
+
+=flex-row($justify: center, $align: center)
+  display: flex
+  justify-content: $justify
+  align-items: $align
+
+=centered-text
+  text-align: center
+  width: 100%
+
+*
+  margin: 0
+  padding: 0
+  box-sizing: border-box
+
+body
+  font-family: $font-main
+  background-color: $color-bg
+  color: $color-text
+
+.wrapper
+  max-width: $max-width
+  margin: 0 auto
+  padding: 20px
+
+.logo
+  +centered-text
+  font-size: 28px
+  font-weight: bold
+  color: $color-logo
+  margin-bottom: 20px
+
+.navbar
+  +section-block(15px)
+  +flex-row(center, center)
+
+  nav
+    +flex-row(center, center)
+    gap: 20px
+
+    a
+      color: $color-link
+      text-decoration: underline
+      font-size: 15px
+
+      &:hover
+        color: darken($color-link, 20%)
+        text-decoration: none
+
+.hero
+  +section-block(40px)
+  +centered-text
+  min-height: 100px
+  +flex-row(center, center)
+
+  p
+    font-size: 16px
+    color: $color-text
+
+.columns
+  +flex-row(space-between, stretch)
+  gap: 15px
+  margin-bottom: 20px
+
+  .column
+    +section-block(20px)
+    flex: 1
+    min-height: 100px
+    margin-bottom: 0
+
+    p
+      font-size: 14px
+      color: $color-text
+
+.footer
+  +section-block(20px)
+  +centered-text
+
+  p
+    font-size: 14px
+    color: $color-text
